@@ -3,7 +3,7 @@ cd /d "%~dp0"
 python -m venv .venv
 call .venv\scripts\activate
 python -m pip install --upgrade pip
-python -m pip install -requirements.txt
+python -m pip install -r requirements.txt
 echo.
 echo Устновилось!
 pause
