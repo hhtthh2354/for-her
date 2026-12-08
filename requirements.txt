@@ -1,1 +1,1 @@
-PySise6
+PySide6
