@@ -1,12 +1,13 @@
 import sys
-from PySide6.QtWidgers import QApplication, Qwidget
+from PySide6.QtWidgets import QApplication, QWidget
 
 app = QApplication([])
 
 window = QWidget()
-window.setwindowtitle("приложение")
+window.setWindowTitle("pon")
 window.resize(800, 800)
+window.setStyleSheet("background-color: red;")
 window.show()
 
-sys.exit(app.axec())
+sys.exit(app.exec())
 
