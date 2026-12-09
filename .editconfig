@@ -1,0 +1,3 @@
+root = true
+[*.py]
+charset = utf-8-bom
