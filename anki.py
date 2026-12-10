@@ -1,18 +1,22 @@
 import sys
-from PySide6.QtWidgets import QApplication, QWidget, QPushButton
+from PySide6.QtWidgets import QApplication, QWidget, QPushButton, QLineEdit
 
 app = QApplication([])
 screen = app.primaryScreen().size()
 
+n = screen.width() - 400
+m = screen.height() - 400
 window = QWidget()
 window.setWindowTitle("pon")
-window.resize(screen.width(), screen.height())
+window.resize(n, m)
 window.setStyleSheet("background-color: black;")
 button = QPushButton("добавить +", window)
-button.resize(100, 20)
-button.move((window.width() - button.width()) // 2, (window.height() - button.height()) // 2)
+button.resize(500, 90)
+button.setStyleSheet("font-size: 24px;")
+button.move((n - button.width()) // 2, (m - button.height()) - 100)
 
 win1 = QWidget()
+text = QLineEdit(win1)
 def click():
     win1.setWindowTitle("слово")
     win1.resize(400, 400)
